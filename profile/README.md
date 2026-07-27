@@ -1,7 +1,6 @@
 # Freakey Labs
 
-Freakey Labs builds local-first, modular tools for governed AI workflows,
-automation, and developer operations.
+Freakey Labs builds local-first, modular tools for governed AI workflows, automation, and developer operations.
 
 ## Current Focus
 
@@ -12,8 +11,7 @@ automation, and developer operations.
 
 ## Projects
 
-Projects are currently in private incubation and will be released after
-product, security, privacy, and licensing review.
+Projects are currently in private incubation and will be released after product, security, privacy, and licensing review.
 
 ## Founder
 
